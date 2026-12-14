@@ -85,7 +85,7 @@ test-suite spec
   build-tool-depends:
       hspec-discover:hspec-discover
   build-depends:
-      aeson >=2.0 && <2.3
+      aeson >=2.0 && <2.4
     , base >=4.10 && <4.22
     , containers >=0.6.5 && <0.9
     , hspec ==2.*
